@@ -1,0 +1,6 @@
+yfinance
+pandas
+numpy
+matplotlib
+backtrader>=1.9.76
+ta
